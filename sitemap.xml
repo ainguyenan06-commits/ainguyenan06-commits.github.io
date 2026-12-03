@@ -1,35 +1,35 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/css" href="http://localhost/detai12/main-sitemap.css"?>
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/css" href="https://ainguyenan06-commits.github.io/main-sitemap.css"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<sitemap>
-		<loc>http://localhost/detai12/post-sitemap.xml</loc>
+		<loc>https://ainguyenan06-commits.github.io/post-sitemap.xml</loc>
 		<lastmod>2026-12-02T20:13:45+00:00</lastmod>
 	</sitemap>
 	<sitemap>
-		<loc>http://localhost/detai12/page-sitemap.xml</loc>
-		<lastmod>2026-12-03T07:09:14+00:00</lastmod>
+		<loc>https://ainguyenan06-commits.github.io/page-sitemap.xml</loc>
+		<lastmod>2026-12-03T14:34:24+00:00</lastmod>
 	</sitemap>
 	<sitemap>
-		<loc>http://localhost/detai12/product-sitemap.xml</loc>
-		<lastmod>2026-12-02T18:29:10+00:00</lastmod>
+		<loc>https://ainguyenan06-commits.github.io/product-sitemap.xml</loc>
+		<lastmod>2026-12-03T13:31:15+00:00</lastmod>
 	</sitemap>
 	<sitemap>
-		<loc>http://localhost/detai12/category-sitemap.xml</loc>
+		<loc>https://ainguyenan06-commits.github.io/category-sitemap.xml</loc>
 		<lastmod>2026-12-02T20:13:45+00:00</lastmod>
 	</sitemap>
 	<sitemap>
-		<loc>http://localhost/detai12/post_tag-sitemap.xml</loc>
+		<loc>https://ainguyenan06-commits.github.io/post_tag-sitemap.xml</loc>
 		<lastmod>2026-12-02T20:13:45+00:00</lastmod>
 	</sitemap>
 	<sitemap>
-		<loc>http://localhost/detai12/product_cat-sitemap.xml</loc>
-		<lastmod>2026-12-02T18:29:10+00:00</lastmod>
+		<loc>https://ainguyenan06-commits.github.io/product_cat-sitemap.xml</loc>
+		<lastmod>2026-12-03T13:31:15+00:00</lastmod>
 	</sitemap>
 	<sitemap>
-		<loc>http://localhost/detai12/product_tag-sitemap.xml</loc>
-		<lastmod>2026-12-02T18:29:10+00:00</lastmod>
+		<loc>https://ainguyenan06-commits.github.io/product_tag-sitemap.xml</loc>
+		<lastmod>2026-12-03T13:31:15+00:00</lastmod>
 	</sitemap>
 	<sitemap>
-		<loc>http://localhost/detai12/author-sitemap.xml</loc>
+		<loc>https://ainguyenan06-commits.github.io/author-sitemap.xml</loc>
 		<lastmod>2026-12-02T10:04:21+00:00</lastmod>
 	</sitemap>
 </sitemapindex>

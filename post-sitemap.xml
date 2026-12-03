@@ -1,103 +1,107 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/css" href="http://localhost/detai12/main-sitemap.css"?>
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/css" href="https://ainguyenan06-commits.github.io/main-sitemap.css"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
-		<loc>http://localhost/detai12/cach-chon-sach-tranh-ehon-phu-hop-cho-be-tu-0-den-3-tuoi/</loc>
+		<loc>https://ainguyenan06-commits.github.io/tin-tuc/</loc>
+		<lastmod>2026-12-02T20:13:45+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://ainguyenan06-commits.github.io/cach-chon-sach-tranh-ehon-phu-hop-cho-be-tu-0-den-3-tuoi/</loc>
 		<lastmod>2026-12-02T19:06:21+00:00</lastmod>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/bv2.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/bv2.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/bv1.jpg</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/bv1.jpg</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/goi-y-sach-phat-trien-tu-duy-va-ngon-ngu-cho-tre-3-den-6-tuoi/</loc>
+		<loc>https://ainguyenan06-commits.github.io/goi-y-sach-phat-trien-tu-duy-va-ngon-ngu-cho-tre-3-den-6-tuoi/</loc>
 		<lastmod>2026-12-02T19:18:19+00:00</lastmod>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/111-2.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/111-2.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/image.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/image.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/tao-goc-doc-sach-nho-xinh-tai-nha-giup-be-ham-doc-moi-ngay/</loc>
+		<loc>https://ainguyenan06-commits.github.io/tao-goc-doc-sach-nho-xinh-tai-nha-giup-be-ham-doc-moi-ngay/</loc>
 		<lastmod>2026-12-02T19:25:50+00:00</lastmod>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-022410.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-022410.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/image-2.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/image-2.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/duy-tri-thoi-quen-doc-sach-truoc-gio-di-ngu-ma-khong-can-ep-buoc/</loc>
+		<loc>https://ainguyenan06-commits.github.io/duy-tri-thoi-quen-doc-sach-truoc-gio-di-ngu-ma-khong-can-ep-buoc/</loc>
 		<lastmod>2026-12-02T19:31:29+00:00</lastmod>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-023057.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-023057.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/image-3.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/image-3.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/lam-sao-de-be-roi-man-hinh-dien-thoai-tivi-va-tim-den-trang-sach/</loc>
+		<loc>https://ainguyenan06-commits.github.io/lam-sao-de-be-roi-man-hinh-dien-thoai-tivi-va-tim-den-trang-sach/</loc>
 		<lastmod>2026-12-02T19:35:31+00:00</lastmod>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-023455.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-023455.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/image-4.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/image-4.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/cung-con-hoc-ky-nang-tu-lap-va-goi-ten-cam-xuc-qua-trang-sach/</loc>
+		<loc>https://ainguyenan06-commits.github.io/cung-con-hoc-ky-nang-tu-lap-va-goi-ten-cam-xuc-qua-trang-sach/</loc>
 		<lastmod>2026-12-02T19:39:39+00:00</lastmod>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-023906.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-023906.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/image-5-scaled.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/image-5-scaled.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/co-nen-cho-tre-lam-quen-voi-sach-song-ngu-viet-anh-tu-som/</loc>
+		<loc>https://ainguyenan06-commits.github.io/co-nen-cho-tre-lam-quen-voi-sach-song-ngu-viet-anh-tu-som/</loc>
 		<lastmod>2026-12-02T19:43:43+00:00</lastmod>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-024159.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-024159.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/image-6.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/image-6.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/review-sach-khoa-hoc-kham-pha-giup-be-giai-dap-vi-sao/</loc>
+		<loc>https://ainguyenan06-commits.github.io/review-sach-khoa-hoc-kham-pha-giup-be-giai-dap-vi-sao/</loc>
 		<lastmod>2026-12-02T19:58:35+00:00</lastmod>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-025658.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-025658.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/image-7.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/image-7.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/goi-y-nhung-cuon-truyen-van-hoc-co-tich-y-nghia-lam-qua-cho-be/</loc>
+		<loc>https://ainguyenan06-commits.github.io/goi-y-nhung-cuon-truyen-van-hoc-co-tich-y-nghia-lam-qua-cho-be/</loc>
 		<lastmod>2026-12-02T20:05:10+00:00</lastmod>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-030319.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-030319.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/image-8.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/image-8.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/vi-sao-truyen-tranh-ehon-la-lua-chon-duoc-phu-huynh-yeu-thich/</loc>
+		<loc>https://ainguyenan06-commits.github.io/vi-sao-truyen-tranh-ehon-la-lua-chon-duoc-phu-huynh-yeu-thich/</loc>
 		<lastmod>2026-12-02T20:13:45+00:00</lastmod>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-031257.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/Anh-chup-man-hinh-2026-12-03-031257.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>http://localhost/detai12/wp-content/uploads/2026/12/image-10.png</image:loc>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/image-10.png</image:loc>
 		</image:image>
 	</url>
 </urlset>

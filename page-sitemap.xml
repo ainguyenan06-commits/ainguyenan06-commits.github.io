@@ -1,64 +1,96 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/css" href="http://localhost/detai12/main-sitemap.css"?>
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/css" href="https://ainguyenan06-commits.github.io/main-sitemap.css"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
-		<loc>http://localhost/detai12/</loc>
-		<lastmod>2026-12-03T03:51:21+00:00</lastmod>
+		<loc>https://ainguyenan06-commits.github.io/</loc>
+		<lastmod>2026-12-03T14:32:42+00:00</lastmod>
+		<image:image>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/m.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/mm.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/mmm.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/mmmm.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/mmmmm.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/mmmmmm.jpg</image:loc>
+		</image:image>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/tin-tuc/</loc>
-		<lastmod>2026-12-01T10:30:40+00:00</lastmod>
-	</url>
-	<url>
-		<loc>http://localhost/detai12/shop/</loc>
+		<loc>https://ainguyenan06-commits.github.io/shop/</loc>
 		<lastmod>2026-12-01T10:40:19+00:00</lastmod>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/checkout/</loc>
+		<loc>https://ainguyenan06-commits.github.io/checkout/</loc>
 		<lastmod>2026-12-01T10:40:47+00:00</lastmod>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/my-account/</loc>
+		<loc>https://ainguyenan06-commits.github.io/my-account/</loc>
 		<lastmod>2026-12-01T10:41:01+00:00</lastmod>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/gioi-thieu/</loc>
+		<loc>https://ainguyenan06-commits.github.io/gioi-thieu/</loc>
 		<lastmod>2026-12-02T21:18:07+00:00</lastmod>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/lien-he/</loc>
+		<loc>https://ainguyenan06-commits.github.io/lien-he/</loc>
 		<lastmod>2026-12-02T21:35:02+00:00</lastmod>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/chinh-sach-mua-hang/</loc>
+		<loc>https://ainguyenan06-commits.github.io/chinh-sach-mua-hang/</loc>
 		<lastmod>2026-12-02T21:41:24+00:00</lastmod>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/chinh-sach-doi-tra/</loc>
+		<loc>https://ainguyenan06-commits.github.io/chinh-sach-doi-tra/</loc>
 		<lastmod>2026-12-02T21:42:56+00:00</lastmod>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/cart/</loc>
+		<loc>https://ainguyenan06-commits.github.io/cart/</loc>
 		<lastmod>2026-12-03T03:46:21+00:00</lastmod>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/en/trang-chu-english/</loc>
-		<lastmod>2026-12-03T04:49:09+00:00</lastmod>
-	</url>
-	<url>
-		<loc>http://localhost/detai12/en/shop-2/</loc>
+		<loc>https://ainguyenan06-commits.github.io/en/shop-2/</loc>
 		<lastmod>2026-12-03T05:53:20+00:00</lastmod>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/en/about/</loc>
+		<loc>https://ainguyenan06-commits.github.io/en/about/</loc>
 		<lastmod>2026-12-03T06:21:40+00:00</lastmod>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/en/contact/</loc>
+		<loc>https://ainguyenan06-commits.github.io/en/contact/</loc>
 		<lastmod>2026-12-03T06:35:49+00:00</lastmod>
 	</url>
 	<url>
-		<loc>http://localhost/detai12/en/blog/</loc>
+		<loc>https://ainguyenan06-commits.github.io/en/blog/</loc>
 		<lastmod>2026-12-03T07:09:14+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://ainguyenan06-commits.github.io/en/trang-chu-english/</loc>
+		<lastmod>2026-12-03T14:34:24+00:00</lastmod>
+		<image:image>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/m.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/mm.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/mmm.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/mmmm.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/mmmmm.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://ainguyenan06-commits.github.io/wp-content/uploads/2026/12/mmmmmm.jpg</image:loc>
+		</image:image>
 	</url>
 </urlset>
 <!-- XML Sitemap generated by Yoast SEO -->
